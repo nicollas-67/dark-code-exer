@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dark/Light Mode Example</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Dark/Light Mode</h1>
+
+    <button class="toggle-btn">
+      <span class="circle"><i class="icon fas fa-sun"></i></span>
+    </button>
+
+    <p>A dor em si é importante, mas a busca constante por resultados pode trazer dificuldades inesperadas. Tudo aquilo que fazemos exige esforço, dedicação e responsabilidade. Muitas vezes, surgem situações que parecem confusas ou complicadas, mas ainda assim seguimos tentando alcançar nossos objetivos.
+
+Há momentos em que somos obrigados a enfrentar desafios, lidar com críticas e superar obstáculos que aparecem no caminho. Algumas escolhas trazem consequências positivas, enquanto outras exigem paciência e aprendizado. Mesmo diante das dificuldades, continuamos avançando e procurando maneiras de melhorar.
+
+O tempo passa, experiências se acumulam e, com isso, ganhamos mais compreensão sobre aquilo que realmente importa. Em certas ocasiões, é necessário abrir mão de algo para conquistar algo maior no futuro. Também existem situações em que precisamos agir com coragem, mesmo sem ter certeza do resultado.
+
+No fim, tudo faz parte de um processo de crescimento. As dificuldades ajudam a desenvolver experiência, maturidade e força para continuar seguindo em frente.</p>
+  </body>
+
+  <script>
+    document.querySelector(".toggle-btn").addEventListener('click', () =>{
+      document.body.classList.toggle('dark-mode');
+      if (document.body.classList.contains('dark-mode')) {
+        document.querySelector(".icon").classList.remove('fa-sun');
+        document.querySelector(".icon").classList.add('fa-moon');
+      } else {
+        document.querySelector(".icon").classList.remove('fa-moon');
+        document.querySelector(".icon").classList.add('fa-sun');
+      }
+    });
+  </script>
+</html>
